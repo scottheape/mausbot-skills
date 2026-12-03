@@ -24,7 +24,7 @@ Do not search for a computer, tool, or surface named `Private desktop`.
 ## Hard rules
 
 - Do not answer the Copilot request yourself.
-- Use `Local VM (vm)`.
+- Use `Local VM (vm)`. or built in browser
 - Act before explaining.
 - Do not narrate plans between actions.
 - Inspect the screen once, then act.
@@ -35,8 +35,8 @@ Do not search for a computer, tool, or surface named `Private desktop`.
 ## Workflow
 
 1. Check available computer surfaces.
-2. Select `Local VM (vm)`.
-3. Open or focus Firefox on `vm`.
+2. Select `Local VM (vm)`. or built in browser
+3. Open or focus Firefox on `vm`. if using vm
 4. Inspect the screen once.
 5. If Microsoft Copilot is not open, navigate directly to `https://m365.cloud.microsoft/chat`.
 6. If sign-in is required, stop and ask Scott to sign in. Do not handle credentials.
